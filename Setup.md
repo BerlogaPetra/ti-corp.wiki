@@ -1,0 +1,1 @@
+Here will be provided info about setup page and examples of usages 
